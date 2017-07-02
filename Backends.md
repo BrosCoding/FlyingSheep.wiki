@@ -52,7 +52,7 @@ sql:
 ```
 | Node           | Description
 | -------------- | -----------
-| ```Host```      | Database host is the host of the database. If this won't work try the ipadress for the host instead.```
+| ```Host```      | Database host is the host of the database. If this won't work try the ipadress for the host instead.
 | ```Database```     | The name of the database.
 | ```Port``` | The port is usually 3306 for mysql. Change it if you have another one.
 | ```User``` | Your username for the database user.
